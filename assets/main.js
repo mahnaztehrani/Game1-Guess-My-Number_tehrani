@@ -8,7 +8,6 @@ const textStart = (text) => {
 
 document.querySelector("#chek").addEventListener("click", () => {
   const numberChek = Number(document.querySelector("#numberChek").value);
-  console.log(numberChek);
   if (!numberChek) {
     textStart("⛔ no number!");
   } else if (numberChek === Secretnumber) {
