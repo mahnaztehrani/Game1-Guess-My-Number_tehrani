@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./src/css/main.css" type="text/css" />
+    <title>Guess My Number</title>
+    <link rel="stylesheet" crossorigin href="./assets/index-p1LHB6K5.css">
+  </head>
+  <body>
+    <div class="w-fuul h-screen bg-indigo-900">
+      <header>
+        <div
+          class="w-full h-[300px] bg-indigo-900 flex flex-col items-center justify-center gap-[20px]"
+        >
+          <h1
+            class="text-white lg:text-[100px] md:text-[60px] sm:text-[40px] text-center font-bold"
+          >
+            Guess My Number
+          </h1>
+          <p class="text-white text-[20px]">( between 1 and 20 )</p>
+          <button
+            id="againbtn"
+            class="text-white bg-gray-700 w-[80px] h-[40px] rounded-[8px] cursor-pointer"
+          >
+            AGAIN
+          </button>
+        </div>
+      </header>
+      <main class="w-full flex">
+        <section class="w-[50%] border-9 border-indigo-950">
+          <div
+            class="w-full h-[400px] bg-indigo-800 flex flex-col justify-center items-center gap-[30px]"
+          >
+            <input
+              id="numberChek"
+              class="bg-[#939191] lg:w-[150px] lg:h-[100px] sm:w-[120px] sm:h-[80px] rounded-[8px] outline-none text-white text-[50px] text-center"
+              type="number"
+            />
+            <button
+              id="chek"
+              class="text-white bg-gray-700 lg:text-[30px] sm:text-[15px] lg:w-[100px] sm:w-[80px] rounded-[8px] p-[8px]"
+            >
+              CHEK
+            </button>
+          </div>
+        </section>
+        <section class="w-[50%] border-9 border-indigo-950">
+          <div
+            class="w-full h-[400px] bg-indigo-800 flex flex-col justify-center items-center gap-[30px]"
+          >
+            <p
+              id="textStart"
+              class="text-white lg:text-[35px] sm:text-[15px] font-bold"
+            >
+              START GUESSING...
+            </p>
+            <p class="text-white lg:text-[30px] sm:text-[13px]">
+              💯 SCORE: <span id="score">20</span>
+            </p>
+            <p class="text-white lg:text-[30px] sm:text-[13px]">
+              🏆 HIGHSCORE: <span id="highscore">0</span>
+            </p>
+            <p
+              id="number"
+              class="bg-[#939191] lg:w-[150px] lg:h-[100px] sm:w-[120px] sm:h-[80px] rounded-[8px] outline-none text-white lg:text-[50px] sm:text-[30px] flex justify-center items-center"
+            >
+              ?
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="../assets/main.js"></script>
+  </body>
+</html>
